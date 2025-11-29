@@ -1,0 +1,24 @@
+@import "tailwindcss";
+
+@theme {
+  --color-primary: #4F46E5;
+  --color-secondary: #10B981;
+  --color-accent: #F59E0B;
+  --color-dark: #1F2937;
+  --color-light: #F3F4F6;
+  --font-sans: 'Inter', 'sans-serif';
+}
+
+@layer components {
+  .btn {
+    @apply px-4 py-2 rounded-lg font-medium transition-all duration-200 active:scale-95;
+  }
+
+  .btn-primary {
+    @apply bg-primary text-white hover:bg-indigo-700 shadow-lg shadow-indigo-500/30;
+  }
+
+  .btn-secondary {
+    @apply bg-white text-dark border border-gray-200 hover:bg-gray-50;
+  }
+}
