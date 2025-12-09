@@ -1,6 +1,7 @@
 import React from 'react';
 import { motion } from 'framer-motion';
 import { ArrowRight } from 'lucide-react';
+import { Link } from 'react-router-dom';
 
 const Hero = () => {
     return (
@@ -33,14 +34,14 @@ const Hero = () => {
                                 className="mt-5 sm:mt-8 sm:flex sm:justify-center lg:justify-start"
                             >
                                 <div className="rounded-md shadow">
-                                    <a href="#" className="w-full flex items-center justify-center px-8 py-3 border border-transparent text-base font-medium rounded-md text-white bg-primary hover:bg-indigo-700 md:py-4 md:text-lg md:px-10 transition-all hover:scale-105">
+                                    <Link to="/shop" className="w-full flex items-center justify-center px-8 py-3 border border-transparent text-base font-medium rounded-md text-white bg-primary hover:bg-indigo-700 md:py-4 md:text-lg md:px-10 transition-all hover:scale-105">
                                         Shop Now
-                                    </a>
+                                    </Link>
                                 </div>
                                 <div className="mt-3 sm:mt-0 sm:ml-3">
-                                    <a href="#" className="w-full flex items-center justify-center px-8 py-3 border border-transparent text-base font-medium rounded-md text-primary bg-indigo-100 hover:bg-indigo-200 md:py-4 md:text-lg md:px-10 transition-all hover:scale-105">
+                                    <Link to="/lookbook" className="w-full flex items-center justify-center px-8 py-3 border border-transparent text-base font-medium rounded-md text-primary bg-indigo-100 hover:bg-indigo-200 md:py-4 md:text-lg md:px-10 transition-all hover:scale-105">
                                         View Lookbook <ArrowRight className="ml-2 w-5 h-5" />
-                                    </a>
+                                    </Link>
                                 </div>
                             </motion.div>
                         </div>

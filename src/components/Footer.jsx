@@ -1,5 +1,6 @@
 import React from 'react';
 import { Facebook, Twitter, Instagram, Youtube, Mail } from 'lucide-react';
+import { Link } from 'react-router-dom';
 
 const Footer = () => {
     return (
@@ -7,9 +8,9 @@ const Footer = () => {
             <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
                 <div className="grid grid-cols-1 md:grid-cols-4 gap-12 mb-12">
                     <div className="col-span-1 md:col-span-1">
-                        <span className="text-2xl font-bold bg-linear-to-r from-primary to-accent bg-clip-text text-transparent mb-4 block">
+                        <Link to="/" className="text-2xl font-bold bg-linear-to-r from-primary to-accent bg-clip-text text-transparent mb-4 block">
                             LuxeStore
-                        </span>
+                        </Link>
                         <p className="text-gray-500 text-sm leading-relaxed">
                             Your one-stop destination for premium fashion and lifestyle products. We believe in quality, sustainability, and style.
                         </p>
@@ -18,20 +19,20 @@ const Footer = () => {
                     <div>
                         <h4 className="text-lg font-semibold text-gray-900 mb-6">Shop</h4>
                         <ul className="space-y-4">
-                            <li><a href="#" className="text-gray-500 hover:text-primary transition-colors">New Arrivals</a></li>
-                            <li><a href="#" className="text-gray-500 hover:text-primary transition-colors">Best Sellers</a></li>
-                            <li><a href="#" className="text-gray-500 hover:text-primary transition-colors">Sale</a></li>
-                            <li><a href="#" className="text-gray-500 hover:text-primary transition-colors">Accessories</a></li>
+                            <li><Link to="/new-arrivals" className="text-gray-500 hover:text-primary transition-colors">New Arrivals</Link></li>
+                            <li><Link to="/shop" className="text-gray-500 hover:text-primary transition-colors">Best Sellers</Link></li>
+                            <li><Link to="/shop" className="text-gray-500 hover:text-primary transition-colors">Sale</Link></li>
+                            <li><Link to="/shop" className="text-gray-500 hover:text-primary transition-colors">Accessories</Link></li>
                         </ul>
                     </div>
 
                     <div>
                         <h4 className="text-lg font-semibold text-gray-900 mb-6">Support</h4>
                         <ul className="space-y-4">
-                            <li><a href="#" className="text-gray-500 hover:text-primary transition-colors">Contact Us</a></li>
-                            <li><a href="#" className="text-gray-500 hover:text-primary transition-colors">Shipping & Returns</a></li>
-                            <li><a href="#" className="text-gray-500 hover:text-primary transition-colors">FAQ</a></li>
-                            <li><a href="#" className="text-gray-500 hover:text-primary transition-colors">Privacy Policy</a></li>
+                            <li><Link to="/contact" className="text-gray-500 hover:text-primary transition-colors">Contact Us</Link></li>
+                            <li><Link to="/shipping" className="text-gray-500 hover:text-primary transition-colors">Shipping & Returns</Link></li>
+                            <li><Link to="/faq" className="text-gray-500 hover:text-primary transition-colors">FAQ</Link></li>
+                            <li><Link to="/privacy" className="text-gray-500 hover:text-primary transition-colors">Privacy Policy</Link></li>
                         </ul>
                     </div>
 
